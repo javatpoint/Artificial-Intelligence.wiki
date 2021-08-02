@@ -50,7 +50,7 @@ A is the starting point, and B the endpoint. The nodes A, B and C are used to de
 
 An informed search algorithm would find the path that leads you closer to your destination. Consider Rubik's cube, for example. It has many possible states and it is very difficult to find the right solution. To find the solution, you will need to use a guided search algorithm. 
 
-## why A* is so important.
+## Why A* is so important.
 
 A*, unlike other algorithms, will only accept a step if it is convincingly reasonable and reasonable according to its functions. It doesn't consider non-optimal steps. This is why A* is an excellent choice for AI systems that mimic the real world, such as video games and machine-learning.
 
